@@ -1,4 +1,6 @@
 
+BiocManager::install("speckle")
+
 library(speckle)
 library(limma)
 library(dplyr)
