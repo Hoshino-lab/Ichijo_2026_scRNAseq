@@ -1,8 +1,10 @@
-# .h5data can be load from https://doi.org/10.5281/zenodo.18308841
+# .h5data can be load from https://doi.org/10.5281/zenodo.18308840
 # Packages must be installed before running this script (see readme for versions).
 # If needed, run once: install.packages("Seurat")
 library(Seurat)
 library(hdf5r)
+
+options(future.globals.maxSize = 2000 * 1024^2)
 
 h5_so_SCT <- function(path,project){
 data <- Read10X_h5(path)
